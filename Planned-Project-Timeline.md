@@ -14,5 +14,6 @@ Timeline to organize and keep in mind the progress necessary for the project.
 * W11 Friday 3 December: implement dialogue-agent-based UI prototype
 ### W12 Monday 6 December 9:00: Project crunch period begins
 * W12 -
+* W13 -
 * W13 Tuesday 7 December 13:00 – 15:00: This session will cover planning for the remainder of the semester, writing your dissertation and evaluating your project.
 ### W13 Friday 17 December 9:00: Project crunch period ends
