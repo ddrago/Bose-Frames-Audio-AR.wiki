@@ -1,0 +1,17 @@
+Timeline to organize and keep in mind the progress necessary for the project. 
+
+## Timeline: 
+### W1 Monday 20 September 9:00: Projects bidding begin
+### W1 Wednesday 22 September 17:00: Projects bidding ends 
+* W3 Friday 8 October: literature review
+* W4 Friday 15 October: sketching possible UI input and output methods 
+* W5 Friday 22 October: sketching possible hierarchical structures of the menu  
+* W6 Friday 29 October: figure out ray casting with head tracking with Frames
+* W7 Friday 5 November: implement head-tracking-based menu/menu-item prototype(s)
+* W8 Friday 12 November: implement dialogue-agent-based menu/menu-item prototype
+* W9 Friday 19 November: implement head-tracking-based UI prototype
+* W10 Friday 26 November: implement dialogue-agent-based UI prototype
+### W1? Monday d? m? 9:00: Project crunch period begins
+* W1?
+### W1? Monday d? m? 9:00: Project crunch period ends
+### W13 Tuesday 7 December 13:00 – 15:00: This session will cover planning for the remainder of the semester, writing your dissertation and evaluating your project.
