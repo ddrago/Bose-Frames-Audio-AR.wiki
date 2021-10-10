@@ -6,7 +6,7 @@ In this section is logged the time spent on the project. This does not only incl
  
 * 1/10/21 [5 hours] Literature review and supervisor meeting
 * 2/10/21 [3 hours] Literature review and admin-sw download (e.g. zotero etc)
-* 6/10/21 [1 hour] Collected Bose Frames and played with them a bit
+* 6/10/21 [1 hours] Collected Bose Frames and played with them a bit
 * 7/10/21 [3 hours] Literature review
 * 8/10/21 [5 hours] Supervisor meeting; debugging failed unity sdk demo attempts
 * 9/10/21 [4 hours] sw dev: managed to access and display motion sensors data
