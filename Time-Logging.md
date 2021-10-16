@@ -11,8 +11,8 @@ In this section is logged the time spent on the project. This does not only incl
 * 8/10/21 [5 hours] Supervisor meeting; debugging failed unity sdk demo attempts
 * 9/10/21 [4 hours] sw dev: managed to access and display motion sensors data
 * 10/10/21 [1 hours] Wiki setup and logging  
-* d/10/21 [ hours]
-* d/10/21 [ hours]
+* 15/10/21 [1 hours] Further testing to incorporate gesture data dn motion sensors data in a single html file
+* 16/10/21 [1 hours] Same as yesterday
 * d/10/21 [ hours]
 * d/10/21 [ hours]
 * d/10/21 [ hours]
