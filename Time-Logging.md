@@ -12,7 +12,7 @@ In this section is logged the time spent on the project. This does not only incl
 * 9/10/21 [4 hours] sw dev: managed to access and display motion sensors data
 * 10/10/21 [1 hours] Wiki setup and logging  
 * 15/10/21 [1 hours] Further testing to incorporate gesture data dn motion sensors data in a single html file
-* 16/10/21 [1 hours] Same as yesterday
+* 16/10/21 [1 hours] Same as yesterday + reading the code properly to understand it
 * d/10/21 [ hours]
 * d/10/21 [ hours]
 * d/10/21 [ hours]
