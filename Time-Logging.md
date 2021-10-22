@@ -14,7 +14,7 @@ In this section is logged the time spent on the project. This does not only incl
 * 15/10/21 [1 hours] Further testing to incorporate gesture data dn motion sensors data in a single html file
 * 16/10/21 [1 hours] Same as yesterday + reading the code properly to understand it
 * 17/10/21 [2.5 hours] First attempt at "gaze tracking", i.e. trying to get the cursor to move depending on the yaw and pitch. 
-* d/10/21 [ hours]
+* 22/10/21 [2 hours] Meeting + Admin
 * d/10/21 [ hours]
 * d/10/21 [ hours]
 * d/10/21 [ hours]
