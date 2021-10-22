@@ -17,3 +17,20 @@ Timeline to organize and keep in mind the progress necessary for the project.
 * W13 -
 * W13 Tuesday 7 December 13:00 – 15:00: This session will cover planning for the remainder of the semester, writing your dissertation and evaluating your project.
 ### W13 Friday 17 December 9:00: Project crunch period ends
+
+
+## TODOs:
+### Lit Review:
+* read the papers given by Steve.
+
+### General product: 
+* test resonance SDK.
+
+### For Head-tracking UI (HTI):
+* try making selectable menu items based on pseudo-cursor position.
+
+### For Conversational User Interface (CI):
+* try getting rasa X to work. If that fails ask Steve for funding for Google's assistant or Alexa. 
+
+## For Gesture-based UI (GBI):
+* try making a novel gesture and test reliability.
