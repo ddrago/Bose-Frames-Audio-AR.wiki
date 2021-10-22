@@ -24,4 +24,4 @@ This is a great idea, and it may be realized using Google's [Resonance SDK](http
 
 Furthermore, he approved my idea to focus my project on a particular goal: **Develop 3 possible UIs: A Head-tracking-based one, a Conversational Interface-based one and a Gesture-based one. Then, test them and compare them, to highlight the possible advantages of each.**
 
-
+Finally, he recommended me to focus on both literature review *and* prototype development at the same time, rather than just doing the prototype as I have been. 
