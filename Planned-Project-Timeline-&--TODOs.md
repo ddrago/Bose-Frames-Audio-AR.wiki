@@ -29,6 +29,8 @@ Timeline to organize and keep in mind the progress necessary for the project.
 
 ### For Head-tracking UI (HTI):
 * try making selectable menu items based on pseudo-cursor position.
+* try orientation-recalibration of the frames
+    * If that works try gesture-activated recalibration of the frames  
 
 ### For Conversational User Interface (CI):
 * try getting rasa X to work. If that fails ask Steve for funding for Google's assistant or Alexa. 
