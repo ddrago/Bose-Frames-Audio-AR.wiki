@@ -28,7 +28,7 @@ Timeline to organize and keep in mind the progress necessary for the project.
 * test resonance SDK.
 
 ### For Head-tracking UI (HTI):
-* try making selectable menu items based on pseudo-cursor position.
+* <span style="color:blue"> Try making selectable menu items based on pseudo-cursor position. </span> 
 * try orientation-recalibration of the frames
     * If that works try gesture-activated recalibration of the frames  
 
