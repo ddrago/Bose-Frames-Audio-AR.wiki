@@ -5,3 +5,6 @@
     * control which item we are selecting via head-tracking (kinda like ray casting)
     * control which item we are selecting via gestures (e.g. scrolling through the list of items shaking your head or looking to the side, or selecting item number three using 3 taps on the side of the device, etc)
 
+* Possible research definition: Comparing HTI and GBI in terms of input and menu types (items in a row, in a column, around the user, etc) to discern the best option.
+
+
