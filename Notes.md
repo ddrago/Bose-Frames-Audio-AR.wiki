@@ -25,3 +25,10 @@ This is a great idea, and it may be realized using Google's [Resonance SDK](http
 Furthermore, he approved my idea to focus my project on a particular goal: **Develop 3 possible UIs: A Head-tracking-based one, a Conversational Interface-based one and a Gesture-based one. Then, test them and compare them, to highlight the possible advantages of each.**
 
 Finally, he recommended me to focus on both literature review *and* prototype development at the same time, rather than just doing the prototype as I have been. 
+
+### 29/10/21
+During the week I have developed a functional HTI where the user can select a different action with a gesture based on the part of the screen they are looking at. This is a significant step forward, and I only have few tasks to complete in order to be able to functionally have a complete prototype. However, this depends on the project I want to tackle. If I want to compare menu types (i.e. HTI, CI, GBI), I need to still complete prototypes of the latter two. 
+
+A meeting today with Steve did make the situation potentially easier however. He told me that I could potentially focus my project on solving the following question: **What is the most appropriate menu item and menu shape for a HTI? How should the menu items of a menu be arranged (Cross, Pie, Half-pie, screen, row, column, etc) to improve UX? How many items can we then fit/how big can items be?**
+
+Either way, now that I have the input of the HTI essentially solved, I need to focus on the output, which involves using the Resonance SDK. 
