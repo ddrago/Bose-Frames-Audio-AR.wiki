@@ -31,7 +31,8 @@ Timeline to organize and keep in mind the progress necessary for the project.
 ### For Head-tracking UI (HTI):
 * [DONE] make selectable menu items based on pseudo-cursor position. 
 * test/develop orientation-recalibration of the frames
-    * If that works try gesture-activated recalibration of the frames  
+    * If that works try setting up an app/html page on the phone that uses the phone's directional data to recalibrate the frames
+    * If that ^ does not work try gesture-activated recalibration of the frames  
 
 ### For Conversational User Interface (CI):
 * get rasa X to work. If that fails ask Steve for funding for Google's assistant or Alexa. 
