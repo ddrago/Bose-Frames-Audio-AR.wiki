@@ -20,3 +20,9 @@ In this section is logged the time spent on the project. This does not only incl
 * d/10/21 [ hours]
 * d/10/21 [ hours]
 * d/10/21 [ hours]
+* 5/11/21 [3 hours] Trying and failing to get Resonance to work
+* /11/21 [ hours] 
+* /11/21 [ hours] 
+* /11/21 [ hours] 
+* /11/21 [ hours] 
+* /11/21 [ hours] 
