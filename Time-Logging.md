@@ -17,12 +17,8 @@ In this section is logged the time spent on the project. This does not only incl
 * 22/10/21 [2 hours] Meeting + Admin
 * 23/10/21 [4 hours] HTI: Tried and failed to simplify code. Subdivided the screen in menu items sections. 
 * 24/10/21 [1.5 hours] HTI: can now select a menu item with double tapping.
-* d/10/21 [ hours]
-* d/10/21 [ hours]
-* d/10/21 [ hours]
-* 5/11/21 [3 hours] Trying and failing to get Resonance to work
-* /11/21 [ hours] 
-* /11/21 [ hours] 
-* /11/21 [ hours] 
-* /11/21 [ hours] 
-* /11/21 [ hours] 
+* 5/11/21 [5 hours] Trying and failing to get Resonance to work
+* 23/12/21 [2 hours] Testing Resonance again. Audio plays, but the 3D effect does not seem to appear.
+* /12/21 [ hours] 
+* /12/21 [ hours] 
+* /12/21 [ hours] 
