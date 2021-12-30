@@ -19,6 +19,6 @@ In this section is logged the time spent on the project. This does not only incl
 * 24/10/21 [1.5 hours] HTI: can now select a menu item with double tapping.
 * 5/11/21 [5 hours] Trying and failing to get Resonance to work
 * 23/12/21 [2 hours] Testing Resonance again. Audio plays, but the 3D effect does not seem to appear.
-* /12/21 [ hours] 
+* 30/12/21 [1 hours] Getting Web Audio to work, i.e. getting a page to just make any sound whatsoever. 
 * /12/21 [ hours] 
 * /12/21 [ hours] 
