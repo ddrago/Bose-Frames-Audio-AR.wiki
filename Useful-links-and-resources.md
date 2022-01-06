@@ -7,4 +7,7 @@
 * [Google Resonance Audio SDK and “tutorial” video]( https://www.youtube.com/watch?v=a3OtayZOing )
 * [↑”Source code”]( https://gamefromscratch.com/hands-on-with-google-resonance-audio/ )
 * [How to transform from a numerical range to another, math formula]( https://math.stackexchange.com/questions/1205733/how-to-convert-or-transform-from-one-range-to-another )
+
+### Web Audio API
+* [Basics](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Using_Web_Audio_API)
 * [How to make a 3D soundscape in Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Web_audio_spatialization_basics)
