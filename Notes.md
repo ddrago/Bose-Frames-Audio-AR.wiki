@@ -49,3 +49,5 @@ Have been trying for the past week to get Web Audio to work. I'm not even stuck 
 
 ### 07/01/22
 Took me a while but I did manage to make a localhost webapp on node.js. So now I just have to load the wav file in order to see if I can play sounds and solve the Cross-origin error problem.
+
+Although I still was not able to play an audio file, I can now play a synthetically generated sine wave sound from the web app. This is something at the very least. 
