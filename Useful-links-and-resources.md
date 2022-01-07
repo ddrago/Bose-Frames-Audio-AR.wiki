@@ -11,3 +11,6 @@
 ### Web Audio API
 * [Basics](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Using_Web_Audio_API)
 * [How to make a 3D soundscape in Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Web_audio_spatialization_basics)
+
+### General web app dev
+* [Node.js simple server](https://www.c-sharpcorner.com/article/creating-server-and-host-html-page-using-node-js/)
