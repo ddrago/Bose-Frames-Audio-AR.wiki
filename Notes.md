@@ -50,4 +50,4 @@ Have been trying for the past week to get Web Audio to work. I'm not even stuck 
 ### 07/01/22
 Took me a while but I did manage to make a localhost webapp on node.js. So now I just have to load the wav file in order to see if I can play sounds and solve the Cross-origin error problem.
 
-Although I still was not able to play an audio file, I can now play a synthetically generated sine wave sound from the web app. This is something at the very least. 
+Although I still was not able to play an audio file, I can now play a synthetically generated sine wave sound from the web app. This is something at the very least. So far, Unity has failed, Resonance has failed, so now, since web audio has failed too, I am really not sure of what to do. I still have the chance to follow this one Web Audio tutorial on spatialization online but I am backed into a corner really. What do I do if I don't get to work either?
